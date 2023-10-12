@@ -2,4 +2,4 @@
 ほげほげ  
 あああ  
 いいい  
-![image](https://github.com/okuura/keyboards-medloor82/assets/1710567/a7f34f98-7375-48db-81c0-57282b95381d)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/9d6429ff-3287-46e4-9bec-93fcb88c44ca" width="1000px">
