@@ -18,13 +18,13 @@ goaisatsuは以下の特徴を有するキーボードです。
 ## キット同梱品
 組み立てる前に以下の部品がキットに含まれるかをご確認ください。
 
-| 部品 | 数量 | 写真 |
-----|---- |---- 
-| PCB | 左右1セット | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2dfa889f-af4a-42bc-b5f4-a30958d9bf4b" width="400px"> |
+| 部品 | 数量 | 写真 | 備考 |
+----|---- |---- |---- 
+| PCB | 左右1セット | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2dfa889f-af4a-42bc-b5f4-a30958d9bf4b" width="400px"> |  |
 | フロントプレート | 左右1セット |
 | バックプレート | 左右1セット |
 | バックプレートカバー | 左右1セット |
-| ProMicro(USB-Micro-B) | 2 |
+| ProMicro(USB-Micro-B) | 2 | 袋に同梱されているピンは不要です（代わりにコンスルーを利用）。 |
 | コンスルー | 4 |
 | TRRSソケット | 2 |
 | リセットスイッチ | 2 |
