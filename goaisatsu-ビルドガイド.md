@@ -109,7 +109,7 @@ PCBの裏面にダイオードのリードがはみ出しますが、ニッパ�
 
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0f872ec5-467c-4627-82bc-0bdf8882b3c1" width="800px">
 
-以下のようにダイオード×82、スイッチソケット×82をはんだ付けできれば完了です。
+以下のようにダイオード×82、スイッチソケット×82をはんだ付けできれば完了です。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/37b88fca-4270-4dfb-9791-99984ecd04de" width="800px">
 
 ### TRRSソケットとリセットスイッチのはんだ付け
@@ -127,12 +127,12 @@ TRRSソケットはPCBの印字に従って差し込み、PCBの裏側からは�
 
 ### ProMicroのはんだ付け
 ProMicroのはんだ付けは少しコツが必要です。  
-ProMicroはPCBに抜き差しできるよう、コンスルーをはんだ付けします。このコンスルーには向きがあるため、まずはこの向きを把握します。  
+ProMicroはPCBに抜き差しできるよう、コンスルーをはんだ付けします。なお、コンスルーには向きがあるため注意します。  
 コンスルー側面からピンが見える向きを表、ピンが見えない向きを裏とします。  
 そして、表でピンがある側を上、ピンがない側を下とします。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/271cb60b-2c0c-476b-8a8d-2ba52de5a498" width="800px">
 
-ProMicroを側面から見た際、両方のコンスルーの表が見え、かつProMicroの基盤側に上がくるようにコンスルーを差し込みます。
+ProMicroを側面から見た際、両方のコンスルーの表が見え、かつProMicroの基盤側に上がくるようにコンスルーを差し込みます。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/ae6f331f-1790-420f-8bee-4e08afcbb76d" width="800px">
 
 反対から見ると、コンスルーが両方とも裏になります。
@@ -157,6 +157,9 @@ PCBではんだ付けした面を下側にし、バックプレートに重ね�
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/cf55a49b-b0c1-43e4-b13f-cedaada0ae0b" width="800px">
 
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2d91b3f2-0d1d-4aa8-bec5-6b832c12b8fe" width="800px">
+
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b78ba616-8d93-4409-858a-6839b78f5018" width="800px">
+
 
 そのままではバックプレートにM2スペーサー(7mm,ﾒｽﾒｽ)がねじ止めされていないため、バックプレートの裏からねじ止めします。  
 赤丸箇所はM2スペーサー(4mm,ｵｽﾒｽ)でねじ止めし、その他はM2ネジでねじ止めします。  
@@ -185,7 +188,7 @@ TRRSケーブルを左右のTRRSジャックに差し込み、USBケーブルで
 
 ## キーマップの変更
 goisatsuはRemapによるキーマップ変更に対応しています。  
-Google Chromeブラウザで https://remap-keys.app/ にアクセスし、「START REMAP FOR YOUR KEYBOARD」をクリックします。
+Google Chromeブラウザで https://remap-keys.app/ にアクセスし、「START REMAP FOR YOUR KEYBOARD」をクリックします。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0174f111-823a-4219-a7cc-c07fc9b929e8" width="800px">
 
 画面が遷移するので、「＋KEYBOARD」をクリックします。
@@ -199,8 +202,8 @@ Google Chromeブラウザで https://remap-keys.app/ にアクセスし、「STA
 https://salicylic-acid3.hatenablog.com/entry/remap-manual
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/42a081ed-360d-4321-8213-69d4a19549c7" width="800px">
 
-作者は普段以下のキーマップで作業しています。  
-https://remap-keys.app/catalog/hYVYtZypfiunSIhrOYjS/keymap?id=jst223cz2xY7gLuIIEu1
+参考までに作者は普段以下のキーマップで作業しています。  
+https://remap-keys.app/catalog/hYVYtZypfiunSIhrOYjS/keymap?id=jst223cz2xY7gLuIIEu1  
 ・シフトキーの左右短押しで英字/かなを切り替え（Mac配列ライク）  
 ・シフトキーの左を押しながらNキーでbackspace、Mキーでdelete    
 ・シフトキーの左を押しながらHJKLでカーソルキー操作（viライク）  
