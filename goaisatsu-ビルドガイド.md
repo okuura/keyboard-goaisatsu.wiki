@@ -199,7 +199,7 @@ Google Chromeブラウザで https://remap-keys.app/ にアクセスし、「STA
 
 キーボードのレイアウトが表示されるので、好みのキーマップに変更します。  
 キーマップの変更には以下の記事が参考になります。
-https://salicylic-acid3.hatenablog.com/entry/remap-manual
+https://salicylic-acid3.hatenablog.com/entry/remap-manual  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/42a081ed-360d-4321-8213-69d4a19549c7" width="800px">
 
 参考までに作者は普段以下のキーマップで作業しています。  
