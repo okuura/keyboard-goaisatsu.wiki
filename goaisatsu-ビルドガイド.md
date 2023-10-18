@@ -181,6 +181,8 @@ PCBではんだ付けした面を下側にし、バックプレートに重ね�
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/695fdff2-1840-4f1b-9445-8ef2316231e1" width="800px">
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c1c1dbc1-75c6-4649-a51c-20ff8a143a69" width="800px">
 
+バックプレートとバックプレートカバーにゴム足を貼り付けます。  
+
 フロントプレートの上から好みのキースイッチとキーキャップをはめ込めば完成です。  
 TRRSケーブルを左右のTRRSジャックに差し込み、USBケーブルでPCと接続すればキーボードとして使用できます。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/a151a33f-eca3-4f37-82dd-31d9781ed81b" width="800px">
