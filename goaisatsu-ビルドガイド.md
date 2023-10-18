@@ -208,3 +208,5 @@ https://remap-keys.app/catalog/hYVYtZypfiunSIhrOYjS/keymap?id=jst223cz2xY7gLuIIE
 ・シフトキーの左を押しながらNキーでbackspace、Mキーでdelete    
 ・シフトキーの左を押しながらHJKLでカーソルキー操作（viライク）  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/98a4fd75-f6f0-4131-9184-fe4ab9167765" width="800px">
+
+以上
