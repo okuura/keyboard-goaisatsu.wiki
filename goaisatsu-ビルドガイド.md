@@ -99,109 +99,109 @@ Google Chromeブラウザから https://remap-keys.app/catalog/hYVYtZypfiunSIhrO
 ### ダイオードとスイッチソケットのはんだ付け
 まず、キット同梱のPCBにダイオードとスイッチソケットをはんだ付けします。  
 ダイオードとスイッチソケットは以下の写真のようにダイオードの記号やスイッチソケットの形状が印字されている面に配置・はんだ付けします。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/36e5f848-f425-451f-8e67-1aa670be30b1)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/36e5f848-f425-451f-8e67-1aa670be30b1" width="800px">
 
 ダイオードは以下のようにダイオード本体に印字されている黒線とPCBに印字されているダイオード記号の棒線の向きが合うようにPCBに差し込みはんだ付けします。  
 PCBの裏面にダイオードのリードがはみ出しますが、ニッパーで切り取ります。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b269f621-e739-43a1-b135-ea24eff781b0)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b269f621-e739-43a1-b135-ea24eff781b0" width="800px">
 
 スイッチソケットは凹凸がPCBにはめ込めるようになっているので、PCBにはめ込んではんだ付けします。（動作確認時にスイッチソケットがはんだ付けできていないケースがよくあるため、しっかりスイッチソケットとPCBがはんだ付けできているか確認ください）  
 
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0f872ec5-467c-4627-82bc-0bdf8882b3c1)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0f872ec5-467c-4627-82bc-0bdf8882b3c1" width="800px">
 
 以下のようにダイオード×82、スイッチソケット×82をはんだ付けできれば完了です。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/37b88fca-4270-4dfb-9791-99984ecd04de)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/37b88fca-4270-4dfb-9791-99984ecd04de" width="800px">
 
 ### TRRSソケットとリセットスイッチのはんだ付け
 次にTRRSソケットとリセットスイッチをはんだ付けします。  
 TRRSソケットはPCBの印字に従って差し込み、PCBの裏側からはんだ付けします。左右で計2箇所はんだ付けできれば完了です。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/8ea8e22d-3216-4752-9082-a9d78e741c90)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/8ea8e22d-3216-4752-9082-a9d78e741c90" width="800px">
 
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/09ada808-9c04-495a-9fac-d7b168e81b2c)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/09ada808-9c04-495a-9fac-d7b168e81b2c" width="800px">
 
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/09be5494-4bb8-4777-a006-0cd73fd4944a)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/09be5494-4bb8-4777-a006-0cd73fd4944a" width="800px">
 
 リセットスイッチもPCBの印字に従って差し込み、PCBの裏側からはんだ付けします。こちらも左右で計2箇所はんだ付けできれば完了です。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/f2686375-27a5-4f67-b145-8ee0552bda77)
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b09dcbe3-0a11-4c08-b820-264915531160)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/f2686375-27a5-4f67-b145-8ee0552bda77" width="800px">
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b09dcbe3-0a11-4c08-b820-264915531160" width="800px">
 
 ### ProMicroのはんだ付け
 ProMicroのはんだ付けは少しコツが必要です。  
 ProMicroはPCBに抜き差しできるよう、コンスルーをはんだ付けします。このコンスルーには向きがあるため、まずはこの向きを把握します。  
 コンスルー側面からピンが見える向きを表、ピンが見えない向きを裏とします。  
 そして、表でピンがある側を上、ピンがない側を下とします。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/271cb60b-2c0c-476b-8a8d-2ba52de5a498)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/271cb60b-2c0c-476b-8a8d-2ba52de5a498" width="800px">
 
 ProMicroを側面から見た際、両方のコンスルーの表が見え、かつProMicroの基盤側に上がくるようにコンスルーを差し込みます。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/ae6f331f-1790-420f-8bee-4e08afcbb76d)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/ae6f331f-1790-420f-8bee-4e08afcbb76d" width="800px">
 
 反対から見ると、コンスルーが両方とも裏になります。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/cc8311c9-f0ec-4546-a7b3-61fb584c4d5c)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/cc8311c9-f0ec-4546-a7b3-61fb584c4d5c" width="800px">
 
 ProMicroにコンスルーを差し込んだらProMicroとコンスルーをはんだ付けしますが、一度PCBにProMicroとコンスルーを差し込んでからはんだ付けすると安定してはんだ付けできます。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/47cc385b-2b5b-406a-9541-1733aa2b3ef0)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/47cc385b-2b5b-406a-9541-1733aa2b3ef0" width="800px">
 
 ProMicroとコンスルーを2個分はんだ付けしたら完了です。
 
 ### PCB・プレートの組み立て
 はんだ付けが完了したら、PCBとプレートを組み立てます。  
 ちなみに、プレートの側面は未塗装のため、サインペンで側面を塗ると質感が向上するのでおすすめです。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/fdfe3fb0-23f9-46aa-a6ba-a8ba696bdb49)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/fdfe3fb0-23f9-46aa-a6ba-a8ba696bdb49" width="800px">
 
 
 まずバックプレートを用意します。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/9513a936-b97d-4444-ae64-db20b78cf726)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/9513a936-b97d-4444-ae64-db20b78cf726" width="800px">
 
 PCBではんだ付けした面を下側にし、バックプレートに重ねます。PCBにはスペーサー用の穴を空けているため、M2スペーサー(7mm,ﾒｽﾒｽ)を差し込みます。  
 この際、左PCBのシフトキーと右PCBのエンターキーに2Uスタビライザーをはめ込みます。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/cf55a49b-b0c1-43e4-b13f-cedaada0ae0b)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/cf55a49b-b0c1-43e4-b13f-cedaada0ae0b" width="800px">
 
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2d91b3f2-0d1d-4aa8-bec5-6b832c12b8fe)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2d91b3f2-0d1d-4aa8-bec5-6b832c12b8fe" width="800px">
 
 そのままではバックプレートにM2スペーサー(7mm,ﾒｽﾒｽ)がねじ止めされていないため、バックプレートの裏からねじ止めします。  
 赤丸箇所はM2スペーサー(4mm,ｵｽﾒｽ)でねじ止めし、その他はM2ネジでねじ止めします。  
 この際、バックプレートの裏面からProMicroも差し込んでください。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/705dfe73-cbe7-4a23-ac72-31223e30755b)
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/7351e3c3-6ad4-4dea-817b-7f151bc1db4c)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/705dfe73-cbe7-4a23-ac72-31223e30755b" width="800px">
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/7351e3c3-6ad4-4dea-817b-7f151bc1db4c" width="800px">
 
 次に、バックプレートカバーにねじ止めします。  
 バックプレートの向きに注意し、以下のように赤丸箇所にM2スペーサー(4mm,ﾒｽﾒｽ) を配置し、裏側からM2ネジでねじ止めします。  
 青丸箇所はこのタイミングではねじ止めしません。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0865439f-39c5-480a-a88b-aa549ad75e0b)
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/f538c3b7-d60d-46ac-9a69-208068096767)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0865439f-39c5-480a-a88b-aa549ad75e0b" width="800px">
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/f538c3b7-d60d-46ac-9a69-208068096767" width="800px">
 
 バックプレートカバーをバックプレートに重ねて青丸箇所をM2ネジでねじ止めします。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c5d06968-011b-4643-b5e4-432ca93e12dc)
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/4fb97c3f-84c5-4eaf-8937-7bf7f4bb21cd)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c5d06968-011b-4643-b5e4-432ca93e12dc" width="800px">
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/4fb97c3f-84c5-4eaf-8937-7bf7f4bb21cd" width="800px">
 
 最後にPCBにフロントプレートを重ね、M2ネジでねじ止めします。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/695fdff2-1840-4f1b-9445-8ef2316231e1)
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c1c1dbc1-75c6-4649-a51c-20ff8a143a69)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/695fdff2-1840-4f1b-9445-8ef2316231e1" width="800px">
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c1c1dbc1-75c6-4649-a51c-20ff8a143a69" width="800px">
 
 フロントプレートの上から好みのキースイッチとキーキャップをはめ込めば完成です。  
 TRRSケーブルを左右のTRRSジャックに差し込み、USBケーブルでPCと接続すればキーボードとして使用できます。  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/a151a33f-eca3-4f37-82dd-31d9781ed81b)
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/557c2bee-570d-4f49-aaed-04ddb677e8fe)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/a151a33f-eca3-4f37-82dd-31d9781ed81b" width="800px">
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/557c2bee-570d-4f49-aaed-04ddb677e8fe" width="800px">
 
 ## キーマップの変更
 goisatsuはRemapによるキーマップ変更に対応しています。  
 Google Chromeブラウザで https://remap-keys.app/ にアクセスし、「START REMAP FOR YOUR KEYBOARD」をクリックします。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0174f111-823a-4219-a7cc-c07fc9b929e8)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0174f111-823a-4219-a7cc-c07fc9b929e8" width="800px">
 
 画面が遷移するので、「＋KEYBOARD」をクリックします。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2ec8d2cd-4097-44a7-8be5-d3b450d48822)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2ec8d2cd-4097-44a7-8be5-d3b450d48822" width="800px">
 
 デバイス一覧に「goaisatsu」が表示されるのでクリックし、接続をクリックします。
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/027528b3-051c-4e21-a1dc-4cd95684d67c)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/027528b3-051c-4e21-a1dc-4cd95684d67c" width="800px">
 
 キーボードのレイアウトが表示されるので、好みのキーマップに変更します。  
 キーマップの変更には以下の記事が参考になります。
 https://salicylic-acid3.hatenablog.com/entry/remap-manual
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/42a081ed-360d-4321-8213-69d4a19549c7)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/42a081ed-360d-4321-8213-69d4a19549c7" width="800px">
 
 作者は普段以下のキーマップで作業しています。  
 https://remap-keys.app/catalog/hYVYtZypfiunSIhrOYjS/keymap?id=jst223cz2xY7gLuIIEu1
 ・シフトキーの左右短押しで英字/かなを切り替え（Mac配列ライク）  
 ・シフトキーの左を押しながらNキーでbackspace、Mキーでdelete    
 ・シフトキーの左を押しながらHJKLでカーソルキー操作（viライク）  
-![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/98a4fd75-f6f0-4131-9184-fe4ab9167765)
+<img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/98a4fd75-f6f0-4131-9184-fe4ab9167765" width="800px">
