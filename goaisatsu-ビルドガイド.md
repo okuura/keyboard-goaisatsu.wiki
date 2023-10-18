@@ -194,6 +194,14 @@ Google Chromeブラウザで https://remap-keys.app/ にアクセスし、「STA
 デバイス一覧に「goaisatsu」が表示されるのでクリックし、接続をクリックします。
 ![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/027528b3-051c-4e21-a1dc-4cd95684d67c)
 
-キーボードのレイアウトが表示されるので、好みのキーマップに変更します。
+キーボードのレイアウトが表示されるので、好みのキーマップに変更します。  
+キーマップの変更には以下の記事が参考になります。
+https://salicylic-acid3.hatenablog.com/entry/remap-manual
 ![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/42a081ed-360d-4321-8213-69d4a19549c7)
 
+作者は普段以下のキーマップで作業しています。  
+https://remap-keys.app/catalog/hYVYtZypfiunSIhrOYjS/keymap?id=jst223cz2xY7gLuIIEu1
+・シフトキーの左右短押しで英字/かなを切り替え（Mac配列ライク）  
+・シフトキーの左を押しながらNキーでbackspace、Mキーでdelete    
+・シフトキーの左を押しながらHJKLでカーソルキー操作（viライク）  
+![image](https://github.com/okuura/keyboard-goaisatsu/assets/1710567/98a4fd75-f6f0-4131-9184-fe4ab9167765)
