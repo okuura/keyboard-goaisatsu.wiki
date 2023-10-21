@@ -115,7 +115,7 @@ PCBの裏面にダイオードのリードがはみ出しますが、ニッパ�
 
 ### TRRSソケットとリセットスイッチのはんだ付け
 次にTRRSソケットとリセットスイッチをはんだ付けします。  
-TRRSソケットはPCBの印字に従って差し込み、PCBの裏側からはんだ付けします。左右で計2箇所はんだ付けできれば完了です。
+TRRSソケットはPCBの印字に従って差し込み、PCBの裏側からはんだ付けします。左右で計2箇所はんだ付けできれば完了です。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/8ea8e22d-3216-4752-9082-a9d78e741c90" width="800px">
 
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/09ada808-9c04-495a-9fac-d7b168e81b2c" width="800px">
