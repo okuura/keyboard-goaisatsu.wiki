@@ -124,6 +124,7 @@ TRRSソケットはPCBの印字に従って差し込み、PCBの裏側からは�
 
 リセットスイッチもPCBの印字に従って差し込み、PCBの裏側からはんだ付けします。こちらも左右で計2箇所はんだ付けできれば完了です。
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/f2686375-27a5-4f67-b145-8ee0552bda77" width="800px">
+
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b09dcbe3-0a11-4c08-b820-264915531160" width="800px">
 
 ### ProMicroのはんだ付け
@@ -166,20 +167,24 @@ PCBではんだ付けした面を下側にし、バックプレートに重ね�
 赤丸箇所はM2スペーサー(4mm,ｵｽﾒｽ)でねじ止めし、その他はM2ネジでねじ止めします。  
 この際、バックプレートの裏面からProMicroも差し込んでください。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/705dfe73-cbe7-4a23-ac72-31223e30755b" width="800px">
+
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/7351e3c3-6ad4-4dea-817b-7f151bc1db4c" width="800px">
 
 次に、バックプレートカバーにねじ止めします。  
 バックプレートの向きに注意し、以下のように赤丸箇所にM2スペーサー(4mm,ﾒｽﾒｽ) を配置し、裏側からM2ネジでねじ止めします。  
 青丸箇所はこのタイミングではねじ止めしません。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/0865439f-39c5-480a-a88b-aa549ad75e0b" width="800px">
+
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/f538c3b7-d60d-46ac-9a69-208068096767" width="800px">
 
 バックプレートカバーをバックプレートに重ねて青丸箇所をM2ネジでねじ止めします。
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c5d06968-011b-4643-b5e4-432ca93e12dc" width="800px">
+
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/4fb97c3f-84c5-4eaf-8937-7bf7f4bb21cd" width="800px">
 
 最後にPCBにフロントプレートを重ね、M2ネジでねじ止めします。
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/695fdff2-1840-4f1b-9445-8ef2316231e1" width="800px">
+
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c1c1dbc1-75c6-4649-a51c-20ff8a143a69" width="800px">
 
 バックプレートとバックプレートカバーにゴム足を貼り付けます。  
@@ -187,6 +192,7 @@ PCBではんだ付けした面を下側にし、バックプレートに重ね�
 フロントプレートの上から好みのキースイッチとキーキャップをはめ込めば完成です。  
 TRRSケーブルを左右のTRRSジャックに差し込み、USBケーブルでPCと接続すればキーボードとして使用できます。  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/a151a33f-eca3-4f37-82dd-31d9781ed81b" width="800px">
+
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/557c2bee-570d-4f49-aaed-04ddb677e8fe" width="800px">
 
 ## キーマップの変更
