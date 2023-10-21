@@ -119,7 +119,7 @@ TRRSソケットはPCBの印字に従って差し込み、PCBの裏側からは�
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/8ea8e22d-3216-4752-9082-a9d78e741c90" width="800px">
 
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/09ada808-9c04-495a-9fac-d7b168e81b2c" width="800px">
-
+  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/09be5494-4bb8-4777-a006-0cd73fd4944a" width="800px">
 
 リセットスイッチもPCBの印字に従って差し込み、PCBの裏側からはんだ付けします。こちらも左右で計2箇所はんだ付けできれば完了です。
@@ -159,7 +159,7 @@ PCBではんだ付けした面を下側にし、バックプレートに重ね�
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/cf55a49b-b0c1-43e4-b13f-cedaada0ae0b" width="800px">
 
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2d91b3f2-0d1d-4aa8-bec5-6b832c12b8fe" width="800px">
-
+  
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b78ba616-8d93-4409-858a-6839b78f5018" width="800px">
 
 
