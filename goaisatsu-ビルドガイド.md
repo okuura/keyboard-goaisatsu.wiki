@@ -18,35 +18,36 @@ goaisatsuは以下の特徴を有するキーボードです。
 ## キット同梱品
 組み立てる前に以下の部品がキットに含まれるかをご確認ください。
 
-| 部品 | 数量 | 写真 | 備考 |
-----|---- |---- |---- 
-| PCB | 左右1セット | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2dfa889f-af4a-42bc-b5f4-a30958d9bf4b" width="400px"> |  |
-| フロントプレート | 左右1セット |
-| バックプレート | 左右1セット |
-| バックプレートカバー | 左右1セット |
-| ProMicro(USB-Micro-B) | 2 |  | 袋に同梱されているピンは不要（代わりにコンスルーを利用）。 |
-| コンスルー | 4 |
-| TRRSソケット | 2 |
-| リセットスイッチ | 2 |
-| スイッチソケット(Hot-swap) | 82 |
-| リードタイプダイオード | 82 |
-| 2Uスタビライザー | 2 |
-| M2ネジ | 30 |
-| M2スペーサー(4mm,ｵｽﾒｽ) | 6 |
-| M2スペーサー(4mm,ﾒｽﾒｽ) | 6 |
-| M2スペーサー(7mm,ﾒｽﾒｽ) | 12 |
-| ゴム足 | 8 |
+| 部品 | 数量 | 写真 |
+----|---- |----  
+| PCB | 左右1セット | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/669401bb-f38c-423d-aa40-92f1eb1d6a5d" width="400px"> |  |
+| フロントプレート | 左右1セット | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/cb6b7b1b-dfd7-4b6b-8734-097b683520f6" width="400px"> |
+| バックプレート | 左右1セット | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/e62e4f3d-5574-47f0-ad92-acdfd646ad06" width="400px"> |
+| バックプレートカバー | 左右1セット | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/5c0d5efd-3b4c-4290-82c8-a49fd381eb92" width="400px"> |
+| ProMicro(USB-Micro-B) ※袋に同梱されているピンは不要（代わりにコンスルーを利用） | 2 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/5382dfbd-db75-4e6d-8319-d044f2dbf854" width="400px"> |
+| コンスルー | 4 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/ec9deb21-d4e2-4e82-9dcd-0ed0bae51ab6" width="400px"> |
+| TRRSソケット | 2 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/32b66a2a-a418-481f-928d-a4686cb70e20" width="400px"> | 
+| リセットスイッチ | 2 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c99410de-fd0d-4774-8225-1df45be5ecf6" width="400px"> |
+| スイッチソケット(Hot-swap) | 82 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/dfe03a7f-bf79-453f-90b0-8e5573b028cb" width="400px"> | 
+| リードタイプダイオード | 82 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/51bfd57d-f333-4d06-a76a-98f4f2d3fe76" width="400px"> |
+| 2Uスタビライザー | 2 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/44a68266-7740-4ac8-91e7-ef42cdd3184e" width="400px"> |
+| M2ネジ | 30 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/6b696091-20eb-4043-a979-e7a30e2f62fe" width="400px"> |
+| M2スペーサー(4mm,ｵｽﾒｽ) | 6 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/b34eaf3f-4400-4c03-a367-1178204440fd" width="400px"> |
+| M2スペーサー(4mm,ﾒｽﾒｽ) | 6 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/92c7ff9c-df85-477d-ad4d-42e87b395c72" width="400px"> |
+| M2スペーサー(7mm,ﾒｽﾒｽ) | 12 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/66b6645a-e673-4ca0-a298-cdbe01eb4c4c" width="400px"> | 
+| ゴム足 | 8 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/341abe1b-c6e9-40bf-bdcf-0008fbb193d5" width="400px"> | 
+
 
 ## 別途用意が必要な部品
 キットを組み立てる上で以下の部品が必要になりますが、キットには同梱されていません。  
 ご自身でご用意の上組み立てを進めてください。
 
-| 部品 | 数量 | 写真 |
-----|---- |---- 
-| MX互換キースイッチ | 82 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/2dfa889f-af4a-42bc-b5f4-a30958d9bf4b" width="400px"> |
-| JIS配列キーキャップ | 82 | a |
-| TRRSケーブル | 1 | a |
-| USB-A to USB-Micro-Bケーブル | 1 | a |
+| 部品 | 数量 | 
+----|---- 
+| MX互換キースイッチ | 82 | 
+| JIS配列キーキャップ | 82 | 
+| TRRSケーブル | 1 | 
+| USB-A to USB-Micro-Bケーブル | 1 | 
 
 ## 組み立てに必要な工具
 キットの組み立てには以下の工具が必要です。  
