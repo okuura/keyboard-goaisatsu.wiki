@@ -36,7 +36,7 @@ goaisatsuは以下の特徴を有するキーボードです。
 | M2スペーサー(4mm,ﾒｽﾒｽ) | 6 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/92c7ff9c-df85-477d-ad4d-42e87b395c72" width="400px"> |
 | M2スペーサー(7mm,ﾒｽﾒｽ) | 12 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/66b6645a-e673-4ca0-a298-cdbe01eb4c4c" width="400px"> | 
 | ゴム足 | 8 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/341abe1b-c6e9-40bf-bdcf-0008fbb193d5" width="400px"> | 
-| ヤスリ | 1（必要となる可能性があるキットに同梱） | <img srg="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/88e06617-32dc-44bf-915c-fc02deb36d08" width="400px"> | 
+| ヤスリ | 1（必要なキットに同梱） | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/88e06617-32dc-44bf-915c-fc02deb36d08" width="400px"> | 
 
 
 ## 別途用意が必要な部品
