@@ -189,7 +189,7 @@ PCBではんだ付けした面を下側にし、バックプレートに重ね�
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c1c1dbc1-75c6-4649-a51c-20ff8a143a69" width="800px">
 
 > [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
+> 一部のキースイッチでフロントプレートへのはめ込みが難しい（かなり力を入れないとはめ込めない）という報告があります。その際は同梱のやすりでフロントプレートを削っていただけますとはめ込みやすくなります。ご迷惑をおかけして申し訳ございません。
 
 バックプレートとバックプレートカバーにゴム足を貼り付けます。  
 
