@@ -36,7 +36,7 @@ goaisatsuは以下の特徴を有するキーボードです。
 | M2スペーサー(4mm,ﾒｽﾒｽ) | 6 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/92c7ff9c-df85-477d-ad4d-42e87b395c72" width="400px"> |
 | M2スペーサー(7mm,ﾒｽﾒｽ) | 12 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/66b6645a-e673-4ca0-a298-cdbe01eb4c4c" width="400px"> | 
 | ゴム足 | 8 | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/341abe1b-c6e9-40bf-bdcf-0008fbb193d5" width="400px"> | 
-| ヤスリ | 1（必要なキットに同梱。[pcbプレートの組み立て](https://github.com/okuura/keyboard-goaisatsu/wiki/goaisatsu-ビルドガイド#pcbプレートの組み立て)にせ解説。） | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/88e06617-32dc-44bf-915c-fc02deb36d08" width="400px"> | 
+| ヤスリ | 1（必要なキットに同梱。[pcbプレートの組み立て](https://github.com/okuura/keyboard-goaisatsu/wiki/goaisatsu-ビルドガイド#pcbプレートの組み立て)にて解説。） | <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/88e06617-32dc-44bf-915c-fc02deb36d08" width="400px"> | 
 
 
 ## 別途用意が必要な部品
@@ -187,6 +187,9 @@ PCBではんだ付けした面を下側にし、バックプレートに重ね�
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/695fdff2-1840-4f1b-9445-8ef2316231e1" width="800px">
 
 <img src="https://github.com/okuura/keyboard-goaisatsu/assets/1710567/c1c1dbc1-75c6-4649-a51c-20ff8a143a69" width="800px">
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
 
 バックプレートとバックプレートカバーにゴム足を貼り付けます。  
 
